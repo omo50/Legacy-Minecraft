@@ -38,6 +38,8 @@ Consider joining the [Nostalgica Reverie Discord](https://discord.gg/6pRkrYxbGW)
 </div>
 
 - [AlphaJam](https://modrinth.com/mod/alphajam) | A Quality of Life mod for a1.2.6 with a bit of Legacy Console Edition flavor.
+
+- [Legacy4Server](https://modrinth.com/modpack/legacy4server) | A server-side only performance modpack for Legacy4J
  
 - [Re-Console](https://modrinth.com/modpack/legacy-minecraft) | A continued Legacy Console Edition experience, expanded upon with modern Java Edition content and QoL!
 
@@ -84,7 +86,7 @@ Consider joining the [Nostalgica Reverie Discord](https://discord.gg/6pRkrYxbGW)
 | All Interfaces                                                             |      ✅      | ✅       |
 | Animated Character (Paper doll in Bedrock Edition)                         |      ✅      | ✅       |
 | Auto-Save Icon                                                             |      ✅      | ✅       |
-| Backports to earlier versions (Currently 1.20.1)                           |      ✅      | ✅       |
+| Backports to earlier version                                               |      ✅      | ✅       |
 | Create or load the world with open LAN (Online Game if using World Host)   |      ✅      | ✅       |
 | Integration with [World Host](https://github.com/Gaming32/world-host)      |      ✅      | ✅       |
 | HUD distance from the bottom (Configurable)                                |      ✅      | ✅       |
@@ -97,7 +99,7 @@ Consider joining the [Nostalgica Reverie Discord](https://discord.gg/6pRkrYxbGW)
 | How To Play Interface                                                      |      ✅      | ✅       |
 | Patch/Update Notes Interface                                               |      ✅      | ✅       |
 | Advanced Hints/Tutorial                                                    |      ❌      | ✅       |
-| Improved Change Skin Interface                                             |      ✅      | ✅       |
+| Change Skin Interface                                                      |      ✅      | ✅       |
 | [Legacy Edition Minigames](https://www.legacyminigames.net/) Compatibility |      ❌      | ✅       |
 | Backports that would need a full remake (<=1.16.5)                         |      ❌      | ❌       |
 
@@ -112,7 +114,3 @@ sudo chmod +x gradlew
 ```
 .\gradlew.bat build
 ```
-
-
-## 🚫 **LEGACY4J** CAN BE CONSIDERED A HACK IN SERVERS EQUIPPED WITH ANTI-CHEATS
-WE ARE NOT RESPONSIBLE FOR PUNISHMENTS RECEIVED IN ANY SERVER
